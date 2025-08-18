@@ -18,7 +18,7 @@ const Header = () => {
   };
 
   return (
-    <header className="w-full h-[92px] px-16 py-4 bg-white border-b border-gray-200 flex justify-between items-center">
+    <header className="w-full h-[92px] px-4 md:px-8 lg:px-16 py-4 bg-white border-b border-gray-200 flex justify-between items-center">
       {/* Logo */}
       <div className="flex items-center">
         <h1 className="text-2xl font-semibold text-black tracking-wide">
@@ -27,7 +27,7 @@ const Header = () => {
       </div>
 
       {/* Navigation Pills */}
-      <div className="flex items-center gap-3 px-2 py-2 bg-gray-100 rounded-full">
+      <div className="hidden md:flex items-center gap-3 px-2 py-2 bg-gray-100 rounded-full">
         {navigationItems.map((item) => (
           <Link
             key={item.path}
@@ -42,9 +42,9 @@ const Header = () => {
       </div>
 
       {/* Right side - Agent Live, Notifications, User */}
-      <div className="flex items-center gap-8">
+      <div className="flex items-center gap-4 md:gap-8">
         {/* Agent Live Status */}
-        <div className="flex items-center gap-3 px-4 py-2 border border-gray-200 rounded-lg">
+        <div className="hidden lg:flex items-center gap-3 px-4 py-2 border border-gray-200 rounded-lg">
           <div className="w-2 h-2 bg-green-500 rounded-full"></div>
           <div className="w-6 h-6">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -58,7 +58,7 @@ const Header = () => {
               <path d="M10 17.5C10 17.5 10.6667 18 12 18C13.3333 18 14 17.5 14 17.5" strokeLinecap="round"/>
             </svg>
           </div>
-          <span className="text-lg font-semibold text-black">Agent Live</span>
+          <span className="hidden xl:inline text-lg font-semibold text-black">Agent Live</span>
         </div>
 
         {/* Notifications */}
