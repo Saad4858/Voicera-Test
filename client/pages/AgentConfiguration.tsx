@@ -13,7 +13,7 @@ const AgentConfiguration = () => {
   const [currentStep, setCurrentStep] = useState(1);
   const [formData, setFormData] = useState({
     businessName: "",
-    primaryLocation: ""
+    primaryLocation: "",
   });
 
   const configSteps: Record<number, ConfigStep> = {
@@ -22,23 +22,23 @@ const AgentConfiguration = () => {
       totalSteps: 15,
       title: "Business Name",
       subtitle: "What is your business name?",
-      completionPercentage: 7
+      completionPercentage: 7,
     },
     3: {
       step: 3,
       totalSteps: 15,
-      title: "Primary Location", 
+      title: "Primary Location",
       subtitle: "Where is your main business location?",
-      completionPercentage: 20
-    }
+      completionPercentage: 20,
+    },
   };
 
   const currentConfig = configSteps[currentStep] || configSteps[1];
 
   const handleInputChange = (field: string, value: string) => {
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
-      [field]: value
+      [field]: value,
     }));
   };
 
@@ -79,7 +79,7 @@ const AgentConfiguration = () => {
 
           {/* Progress Bar */}
           <div className="h-2.5 bg-gray-300 rounded-full overflow-hidden">
-            <div 
+            <div
               className="h-full bg-black rounded-l-full transition-all duration-300"
               style={{ width: `${currentConfig.completionPercentage}%` }}
             />
@@ -103,17 +103,18 @@ const AgentConfiguration = () => {
               <input
                 type="text"
                 placeholder={
-                  currentStep === 1 
-                    ? "Enter your business name?" 
+                  currentStep === 1
+                    ? "Enter your business name?"
                     : "City, State or Full Address"
                 }
                 value={
-                  currentStep === 1 
-                    ? formData.businessName 
+                  currentStep === 1
+                    ? formData.businessName
                     : formData.primaryLocation
                 }
                 onChange={(e) => {
-                  const field = currentStep === 1 ? "businessName" : "primaryLocation";
+                  const field =
+                    currentStep === 1 ? "businessName" : "primaryLocation";
                   handleInputChange(field, e.target.value);
                 }}
                 className="w-full bg-transparent text-lg font-semibold text-gray-500 placeholder:text-gray-500 outline-none"
@@ -131,7 +132,7 @@ const AgentConfiguration = () => {
             <ArrowLeft className="w-6 h-6" />
             Previous
           </button>
-          
+
           <button
             onClick={handleNext}
             className="flex items-center gap-2.5 px-5 py-3.5 bg-black rounded-lg text-lg font-semibold text-white hover:bg-gray-800 transition-colors"

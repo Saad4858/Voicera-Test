@@ -1,5 +1,12 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Phone, Calendar, Settings, MessageCircle, Play } from "lucide-react";
+import {
+  ArrowRight,
+  Phone,
+  Calendar,
+  Settings,
+  MessageCircle,
+  Play,
+} from "lucide-react";
 
 const Index = () => {
   return (
@@ -15,7 +22,9 @@ const Index = () => {
               </span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              Automate customer calls, schedule appointments, and provide 24/7 support with intelligent AI voice agents that understand and respond naturally.
+              Automate customer calls, schedule appointments, and provide 24/7
+              support with intelligent AI voice agents that understand and
+              respond naturally.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -50,16 +59,19 @@ const Index = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {/* Dashboard */}
-          <Link 
+          <Link
             to="/"
             className="group bg-white rounded-2xl p-8 shadow-sm border border-gray-200 hover:shadow-lg hover:border-gray-300 transition-all"
           >
             <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
               <Phone className="w-6 h-6 text-blue-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Dashboard</h3>
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Dashboard
+            </h3>
             <p className="text-gray-600 mb-4">
-              Monitor AI agent performance, call analytics, and real-time metrics.
+              Monitor AI agent performance, call analytics, and real-time
+              metrics.
             </p>
             <div className="flex items-center text-black font-medium group-hover:gap-2 transition-all">
               View Dashboard <ArrowRight className="w-4 h-4 ml-1" />
@@ -67,14 +79,16 @@ const Index = () => {
           </Link>
 
           {/* Call Logs */}
-          <Link 
+          <Link
             to="/call-logs"
             className="group bg-white rounded-2xl p-8 shadow-sm border border-gray-200 hover:shadow-lg hover:border-gray-300 transition-all"
           >
             <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-6">
               <MessageCircle className="w-6 h-6 text-green-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Call Logs</h3>
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Call Logs
+            </h3>
             <p className="text-gray-600 mb-4">
               Review call history, transcripts, and conversation outcomes.
             </p>
@@ -84,14 +98,16 @@ const Index = () => {
           </Link>
 
           {/* Agent Management */}
-          <Link 
+          <Link
             to="/agent-management"
             className="group bg-white rounded-2xl p-8 shadow-sm border border-gray-200 hover:shadow-lg hover:border-gray-300 transition-all"
           >
             <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
               <Settings className="w-6 h-6 text-purple-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Agent Management</h3>
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Agent Management
+            </h3>
             <p className="text-gray-600 mb-4">
               Configure AI agent knowledge, voice settings, and behavior.
             </p>
@@ -101,14 +117,16 @@ const Index = () => {
           </Link>
 
           {/* Bookings */}
-          <Link 
+          <Link
             to="/bookings"
             className="group bg-white rounded-2xl p-8 shadow-sm border border-gray-200 hover:shadow-lg hover:border-gray-300 transition-all"
           >
             <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-6">
               <Calendar className="w-6 h-6 text-orange-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Bookings</h3>
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Bookings
+            </h3>
             <p className="text-gray-600 mb-4">
               Manage customer appointments and scheduling system.
             </p>
@@ -118,14 +136,16 @@ const Index = () => {
           </Link>
 
           {/* Test Agent */}
-          <Link 
+          <Link
             to="/test-agent"
             className="group bg-white rounded-2xl p-8 shadow-sm border border-gray-200 hover:shadow-lg hover:border-gray-300 transition-all"
           >
             <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-6">
               <Play className="w-6 h-6 text-red-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Test Agent</h3>
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Test Agent
+            </h3>
             <p className="text-gray-600 mb-4">
               Simulate customer calls and test AI agent responses.
             </p>
@@ -135,14 +155,16 @@ const Index = () => {
           </Link>
 
           {/* Agent Configuration */}
-          <Link 
+          <Link
             to="/agent-configuration"
             className="group bg-white rounded-2xl p-8 shadow-sm border border-gray-200 hover:shadow-lg hover:border-gray-300 transition-all"
           >
             <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mb-6">
               <Settings className="w-6 h-6 text-gray-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Agent Setup</h3>
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Agent Setup
+            </h3>
             <p className="text-gray-600 mb-4">
               Step-by-step wizard to configure your AI agent from scratch.
             </p>
@@ -157,9 +179,12 @@ const Index = () => {
       <footer className="bg-white border-t border-gray-200 mt-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="text-center">
-            <h3 className="text-2xl font-semibold text-black mb-2">Voicera AI</h3>
+            <h3 className="text-2xl font-semibold text-black mb-2">
+              Voicera AI
+            </h3>
             <p className="text-gray-600">
-              Built with React, TypeScript, Tailwind CSS, and modern web technologies
+              Built with React, TypeScript, Tailwind CSS, and modern web
+              technologies
             </p>
           </div>
         </div>

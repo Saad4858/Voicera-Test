@@ -14,21 +14,30 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+        sans: [
+          "Inter",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "Segoe UI",
+          "Roboto",
+          "Helvetica",
+          "Arial",
+          "sans-serif",
+        ],
       },
       fontSize: {
-        'xs': ['12px', '16px'],
-        'sm': ['14px', '20px'],
-        'base': ['16px', '24px'],
-        'lg': ['18px', '28px'],
-        'xl': ['20px', '28px'],
-        '2xl': ['24px', '32px'],
-        '3xl': ['30px', '36px'],
+        xs: ["12px", "16px"],
+        sm: ["14px", "20px"],
+        base: ["16px", "24px"],
+        lg: ["18px", "28px"],
+        xl: ["20px", "28px"],
+        "2xl": ["24px", "32px"],
+        "3xl": ["30px", "36px"],
       },
       letterSpacing: {
-        'tight': '-0.225px',
-        'normal': '-0.1px',
-        'wide': '-0.144px',
+        tight: "-0.225px",
+        normal: "-0.1px",
+        wide: "-0.144px",
       },
       colors: {
         border: "hsl(var(--border))",
@@ -91,16 +100,16 @@ export default {
         },
       },
       borderRadius: {
-        lg: "var(--radius)", /* 12px */
-        md: "calc(var(--radius) - 4px)", /* 8px */
-        sm: "calc(var(--radius) - 8px)", /* 4px */
+        lg: "var(--radius)" /* 12px */,
+        md: "calc(var(--radius) - 4px)" /* 8px */,
+        sm: "calc(var(--radius) - 8px)" /* 4px */,
         xl: "16px",
         "2xl": "20px",
         "3xl": "28px",
       },
       spacing: {
-        '18': '4.5rem', /* 72px */
-        '22': '5.5rem', /* 88px */
+        "18": "4.5rem" /* 72px */,
+        "22": "5.5rem" /* 88px */,
       },
       keyframes: {
         "accordion-down": {

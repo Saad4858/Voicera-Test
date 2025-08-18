@@ -25,17 +25,59 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           {/* Main Application Routes */}
-          <Route path="/" element={<Layout><Dashboard /></Layout>} />
-          <Route path="/bookings" element={<Layout><Bookings /></Layout>} />
-          <Route path="/call-logs" element={<Layout><CallLogs /></Layout>} />
-          <Route path="/agent-management" element={<Layout><AgentManagement /></Layout>} />
-          <Route path="/test-agent" element={<Layout><TestAgent /></Layout>} />
+          <Route
+            path="/"
+            element={
+              <Layout>
+                <Dashboard />
+              </Layout>
+            }
+          />
+          <Route
+            path="/bookings"
+            element={
+              <Layout>
+                <Bookings />
+              </Layout>
+            }
+          />
+          <Route
+            path="/call-logs"
+            element={
+              <Layout>
+                <CallLogs />
+              </Layout>
+            }
+          />
+          <Route
+            path="/agent-management"
+            element={
+              <Layout>
+                <AgentManagement />
+              </Layout>
+            }
+          />
+          <Route
+            path="/test-agent"
+            element={
+              <Layout>
+                <TestAgent />
+              </Layout>
+            }
+          />
 
           {/* Agent Configuration - Full Screen */}
           <Route path="/agent-configuration" element={<AgentConfiguration />} />
 
           {/* 404 Page */}
-          <Route path="*" element={<Layout><NotFound /></Layout>} />
+          <Route
+            path="*"
+            element={
+              <Layout>
+                <NotFound />
+              </Layout>
+            }
+          />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
