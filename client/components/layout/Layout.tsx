@@ -9,7 +9,7 @@ const Layout = ({ children }: LayoutProps) => {
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <main className="px-16 py-7">
+      <main className="px-4 md:px-8 lg:px-16 py-7">
         {children}
       </main>
     </div>
